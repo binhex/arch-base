@@ -145,7 +145,7 @@ jobs:
             echo "${{ secrets.TDB_PAT }}" | gh auth login --with-token
 
             # construct array of repos to trigger builds for
-            declare -a int_repos_array=("arch-int-vpn" "arch-int-gui" "arch-devel")
+            declare -a int_repos_array=("arch-int-gui" "arch-devel")
 
             # process repos and create release (triggers action to build)
             for int_repo in "${int_repos_array[@]}"; do
